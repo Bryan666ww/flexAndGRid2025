@@ -1,0 +1,95 @@
+.padre{
+    background-color: rgb(244, 244, 20);
+    padding: 25px;
+    display: flex;
+    flex-direction: row;
+    /*flex-direction: column-reverse;*/
+    height: 800px;
+    flex-wrap: wrap-reverse;
+    flex-grow: 700px;
+    justify-content: center;
+    /*justify-content: start;*/
+    align-items: center;
+    border: 10px;
+    border-style: double;
+    
+    
+}
+.padre .caja{
+    background-color: greenyellow;
+    margin: 6px;
+    border: 4px;
+    border-style: solid;
+    border-color: black;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    width: 200px;
+    height: 70px;
+    border: 10px;
+    border-style: double;
+    background-image: url("imagenes/azar.jpg");
+    width: auto;
+    height: auto;
+
+}
+.caja img{
+    max-width: 100px;
+    max-height: 100px;
+}
+body{
+    background-color: rgb(234, 215, 215);
+}
+*{margin: 20px;
+    
+    
+}
+.padre-grid{
+    background-color: aquamarine;
+    padding: 10px;
+    border: 10px;
+    border-style: double;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+.padre-grid .cajaA{
+    background-color: palevioletred;
+    font-size: 30px;
+    border: 10px;
+    border-style: double;
+    grid-column: 1/4;
+    grid-row: 1/2;
+    
+
+}
+.padre-grid .cajaB{
+    background-color: rgb(212, 239, 62);
+    font-size: 30px;
+    border: 10px;
+    border-style: double;
+    grid-column: 1/1;
+    grid-row: 2/3;
+
+}
+.padre-grid .cajaC{
+    background-color: rgb(112, 216, 200);
+    font-size: 30px;
+    border: 10px;
+    border-style: double;
+
+}
+.padre-grid .cajaD{
+    background-color: rgb(213, 183, 148);
+    font-size: 30px;
+    border: 10px;
+    border-style: double;
+
+}
+.padre-grid .cajaE{
+    background-color: rgb(247, 220, 85);
+    font-size: 30px;
+    border: 10px;
+    border-style: double;
+    grid-column: 1/4;
+
+}
